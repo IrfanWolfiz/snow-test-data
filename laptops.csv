@@ -2,9 +2,9 @@ name,serial_number,manufacturer,model,os,assigned_to
 TEST-LAP-001,SN1001,Dell,Latitude 5440,Windows 11,abc@abc.com
 TEST-LAP-002,SN1002,Lenovo,ThinkPad T14,Windows 11,abc@abc.com
 TEST-LAP-003,SN1003,HP,EliteBook 840,Windows 11,abc@abc.com
-TEST-LAP-004,SN1004,Dell,Latitude 7440,Windows 11,fake.user4@nowhere.test
-TEST-LAP-005,SN1005,Lenovo,ThinkPad X1 Carbon,Windows 10,fake.user5@nowhere.test
-TEST-LAP-006,SN1006,HP,ProBook 450,Windows 11,fake.user6@nowhere.test
+TEST-LAP-004,SN1004,Dell,Latitude 7440,Windows 11,no.such.user4@missing.test
+TEST-LAP-005,SN1005,Lenovo,ThinkPad X1 Carbon,Windows 10,no.such.user5@missing.test
+TEST-LAP-006,SN1006,HP,ProBook 450,Windows 11,no.such.user6@missing.test
 TEST-LAP-007,SN1007,Apple,MacBook Air M2,macOS 14,
 TEST-LAP-008,SN1008,Apple,MacBook Pro 14,macOS 15,
 TEST-LAP-009,SN1009,Dell,XPS 13,Windows 11,
