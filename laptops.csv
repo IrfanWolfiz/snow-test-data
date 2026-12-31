@@ -2,9 +2,9 @@ name,serial_number,manufacturer,model,os,assigned_to
 TEST-LAP-001,SN1001,Dell,Latitude 5440,Windows 11,abc@abc.com
 TEST-LAP-002,SN1002,Lenovo,ThinkPad T14,Windows 11,abc@abc.com
 TEST-LAP-003,SN1003,HP,EliteBook 840,Windows 11,abc@abc.com
-TEST-LAP-004,SN1004,Dell,Latitude 7440,Windows 11,no.such.user4@missing.test
-TEST-LAP-005,SN1005,Lenovo,ThinkPad X1 Carbon,Windows 10,no.such.user5@missing.test
-TEST-LAP-006,SN1006,HP,ProBook 450,Windows 11,no.such.user6@missing.test
+TEST-LAP-004,SN1004,Dell,Latitude 7440,Windows 11,ghost.user4@missing.test
+TEST-LAP-005,SN1005,Lenovo,ThinkPad X1 Carbon,Windows 10,ghost.user5@missing.test
+TEST-LAP-006,SN1006,HP,ProBook 450,Windows 11,ghost.user6@missing.test
 TEST-LAP-007,SN1007,Apple,MacBook Air M2,macOS 14,
 TEST-LAP-008,SN1008,Apple,MacBook Pro 14,macOS 15,
 TEST-LAP-009,SN1009,Dell,XPS 13,Windows 11,
@@ -19,3 +19,8 @@ TEST-LAP-017,SN1017,Lenovo,ThinkPad L14,Windows 11,
 TEST-LAP-018,SN1018,HP,EliteBook 640,Windows 10,
 TEST-LAP-019,SN1019,Apple,MacBook Pro 16,macOS 15,
 TEST-LAP-020,SN1020,Microsoft,Surface Pro 9,Windows 11,
+TEST-LAP-021,SN1021,Dell,Precision 3581,Windows 11,xyz@abc.com
+TEST-LAP-022,SN1022,Lenovo,ThinkPad P1,Windows 11,abc@abc.com
+TEST-LAP-023,SN1023,HP,EliteBook 860,Windows 11,ghost.user23@missing.test
+TEST-LAP-024,SN1024,Apple,MacBook Pro 14 M4,macOS 15,ghost.user24@missing.test
+TEST-LAP-025,SN1025,Microsoft,Surface Laptop 7,Windows 11,
