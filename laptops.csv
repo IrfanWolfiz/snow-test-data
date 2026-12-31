@@ -7,3 +7,10 @@ TEST-LAP-005,SN1005,Lenovo,ThinkPad X1 Carbon,Windows 10
 TEST-LAP-006,SN1006,HP,ProBook 450,Windows 11
 TEST-LAP-007,SN1007,Apple,MacBook Air M2,macOS 14
 TEST-LAP-008,SN1008,Apple,MacBook Pro 14,macOS 15
+TEST-LAP-009,SN1009,Dell,XPS 13,Windows 11
+TEST-LAP-010,SN1010,Lenovo,ThinkPad E14,Windows 11
+TEST-LAP-011,SN1011,HP,ZBook Firefly 14,Windows 11
+TEST-LAP-012,SN1012,Microsoft,Surface Laptop 5,Windows 11
+TEST-LAP-013,SN1013,Asus,ExpertBook B5,Windows 10
+TEST-LAP-014,SN1014,Acer,TravelMate P2,Windows 10
+TEST-LAP-015,SN1015,Apple,MacBook Air M3,macOS 15
