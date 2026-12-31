@@ -14,3 +14,8 @@ TEST-LAP-012,SN1012,Microsoft,Surface Laptop 5,Windows 11
 TEST-LAP-013,SN1013,Asus,ExpertBook B5,Windows 10
 TEST-LAP-014,SN1014,Acer,TravelMate P2,Windows 10
 TEST-LAP-015,SN1015,Apple,MacBook Air M3,macOS 15
+TEST-LAP-016,SN1016,Dell,Latitude 3540,Windows 11
+TEST-LAP-017,SN1017,Lenovo,ThinkPad L14,Windows 11
+TEST-LAP-018,SN1018,HP,EliteBook 640,Windows 10
+TEST-LAP-019,SN1019,Apple,MacBook Pro 16,macOS 15
+TEST-LAP-020,SN1020,Microsoft,Surface Pro 9,Windows 11
