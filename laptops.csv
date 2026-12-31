@@ -1,21 +1,21 @@
-name,serial_number,manufacturer,model,os
-TEST-LAP-001,SN1001,Dell,Latitude 5440,Windows 11
-TEST-LAP-002,SN1002,Lenovo,ThinkPad T14,Windows 11
-TEST-LAP-003,SN1003,HP,EliteBook 840,Windows 11
-TEST-LAP-004,SN1004,Dell,Latitude 7440,Windows 11
-TEST-LAP-005,SN1005,Lenovo,ThinkPad X1 Carbon,Windows 10
-TEST-LAP-006,SN1006,HP,ProBook 450,Windows 11
-TEST-LAP-007,SN1007,Apple,MacBook Air M2,macOS 14
-TEST-LAP-008,SN1008,Apple,MacBook Pro 14,macOS 15
-TEST-LAP-009,SN1009,Dell,XPS 13,Windows 11
-TEST-LAP-010,SN1010,Lenovo,ThinkPad E14,Windows 11
-TEST-LAP-011,SN1011,HP,ZBook Firefly 14,Windows 11
-TEST-LAP-012,SN1012,Microsoft,Surface Laptop 5,Windows 11
-TEST-LAP-013,SN1013,Asus,ExpertBook B5,Windows 10
-TEST-LAP-014,SN1014,Acer,TravelMate P2,Windows 10
-TEST-LAP-015,SN1015,Apple,MacBook Air M3,macOS 15
-TEST-LAP-016,SN1016,Dell,Latitude 3540,Windows 11
-TEST-LAP-017,SN1017,Lenovo,ThinkPad L14,Windows 11
-TEST-LAP-018,SN1018,HP,EliteBook 640,Windows 10
-TEST-LAP-019,SN1019,Apple,MacBook Pro 16,macOS 15
-TEST-LAP-020,SN1020,Microsoft,Surface Pro 9,Windows 11
+name,serial_number,manufacturer,model,os,assigned_to
+TEST-LAP-001,SN1001,Dell,Latitude 5440,Windows 11,abc@abc.com
+TEST-LAP-002,SN1002,Lenovo,ThinkPad T14,Windows 11,abc@abc.com
+TEST-LAP-003,SN1003,HP,EliteBook 840,Windows 11,abc@abc.com
+TEST-LAP-004,SN1004,Dell,Latitude 7440,Windows 11,fake.user4@nowhere.test
+TEST-LAP-005,SN1005,Lenovo,ThinkPad X1 Carbon,Windows 10,fake.user5@nowhere.test
+TEST-LAP-006,SN1006,HP,ProBook 450,Windows 11,fake.user6@nowhere.test
+TEST-LAP-007,SN1007,Apple,MacBook Air M2,macOS 14,
+TEST-LAP-008,SN1008,Apple,MacBook Pro 14,macOS 15,
+TEST-LAP-009,SN1009,Dell,XPS 13,Windows 11,
+TEST-LAP-010,SN1010,Lenovo,ThinkPad E14,Windows 11,
+TEST-LAP-011,SN1011,HP,ZBook Firefly 14,Windows 11,
+TEST-LAP-012,SN1012,Microsoft,Surface Laptop 5,Windows 11,
+TEST-LAP-013,SN1013,Asus,ExpertBook B5,Windows 10,
+TEST-LAP-014,SN1014,Acer,TravelMate P2,Windows 10,
+TEST-LAP-015,SN1015,Apple,MacBook Air M3,macOS 15,
+TEST-LAP-016,SN1016,Dell,Latitude 3540,Windows 11,
+TEST-LAP-017,SN1017,Lenovo,ThinkPad L14,Windows 11,
+TEST-LAP-018,SN1018,HP,EliteBook 640,Windows 10,
+TEST-LAP-019,SN1019,Apple,MacBook Pro 16,macOS 15,
+TEST-LAP-020,SN1020,Microsoft,Surface Pro 9,Windows 11,
